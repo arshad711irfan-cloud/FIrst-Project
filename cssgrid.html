@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>flex</title>
+    <style>
+      .container {
+        background-color: black;
+        font-family: sans-serif;
+        font-size: 34px;
+        margin: 40px;
+        display: grid;
+        grid-template-columns: 150px 150px 150px 150px;
+        grid-template-rows: 150px 150px;
+        gap: 10px;
+        width: 800px;
+        height: 800px;
+        justify-content: end;
+        align-content: end;
+        justify-items: center;
+        align-items: center;
+      }
+      .cl-1 {
+        background-color: aqua;
+        align-self: center;
+        justify-self: center;
+      }
+      .cl-2 {
+        background-color: greenyellow;
+        height: 100px;
+      }
+      .cl-3 {
+        background-color: pink;
+        align-self: start;
+        justify-self: start;
+      }
+      .cl-4 {
+        background-color: orchid;
+        align-self: end;
+        justify-self: end;
+      }
+      .cl-5 {
+        background-color: rebeccapurple;
+      }
+      .cl-6 {
+        background-color: yellowgreen;
+        justify-self: center;
+        align-self: center;
+      }
+      .cl-7 {
+        background-color: red;
+      }
+
+      .cl-8 {
+        background-color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="Back cl-1">html</div>
+      <div class="Back cl-2">css</div>
+      <div class="Back cl-3">jss</div>
+      <div class="Back cl-4">react</div>
+      <div class="Back cl-5">node</div>
+      <div class="Back cl-6">c</div>
+      <div class="Back cl-7">mango db</div>
+      <div class="Back cl-8">java</div>
+    </div>
+  </body>
+</html>
